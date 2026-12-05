@@ -6,4 +6,4 @@
 
  [more Blogs here ↗️](https://hashnode.com/@abhayshashnode)
 
-[Resume...↗️](https://drive.google.com/file/d/1AFYwSfdsjIkgq-RvIELUfajD8WLw83pU/view)
+[Resume...↗️](https://drive.google.com/drive/folders/14-f2Xpd4fAxH51SBYrQPPhd-TR6o5Ta0)
